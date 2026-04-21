@@ -1,0 +1,11 @@
+# Research source configuration
+# List of URLs/topics for daily searches
+sources:
+  - "TradingView"  # strategy ideas
+  - "blogs"        # quant blogs
+  - "GitHub"       # public repos
+  - "SSRN"         # preprints
+  - "arXiv"        # quant papers
+
+max_ideas_per_source: 10
+skip_domains: []

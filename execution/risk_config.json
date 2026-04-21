@@ -1,0 +1,32 @@
+{
+  "_metadata": {
+    "source": "frozen_fallback_full",
+    "generated_at": "2026-04-20T15:31:27.083113",
+    "instruments_extracted": 2
+  },
+  "instruments": {
+    "BTC_USD": {
+      "stop_atr_mult": 2.5,
+      "atr_period": 14,
+      "risk_pct": 0.02,
+      "cumret": 0,
+      "sharpe": 0.351,
+      "max_dd": 0.2
+    },
+    "AUD_USD": {
+      "stop_atr_mult": 2.5,
+      "atr_period": 14,
+      "risk_pct": 0.02,
+      "cumret": 0,
+      "sharpe": 0.146,
+      "max_dd": 0.2
+    }
+  },
+  "defaults": {
+    "stop_atr_mult": 2.5,
+    "risk_pct": 0.005,
+    "atr_period": 14,
+    "adx_period": 14,
+    "adx_thresh": 20
+  }
+}

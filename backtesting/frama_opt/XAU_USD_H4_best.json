@@ -1,0 +1,27 @@
+{
+  "params": {
+    "period": 43,
+    "fc": 1.92901619333712,
+    "sc": 195.33558211761695,
+    "atr_mult": 5.013124742353476,
+    "adx_period": 19,
+    "adx_thresh": 19.41662217685706,
+    "min_dist_pct": 0.003112227534412993
+  },
+  "is_metrics": {
+    "sharpe": -0.5028915477258035,
+    "max_drawdown": 0.15467420925354888,
+    "n_trades": 208,
+    "win_rate": 0.5048076923076923,
+    "ann_ret": 0,
+    "sortino": 0
+  },
+  "os_metrics": {
+    "sharpe": -0.4273954376887539,
+    "max_drawdown": 0.23282255962434922,
+    "n_trades": 299,
+    "win_rate": 0.48494983277591974,
+    "ann_ret": 0,
+    "sortino": 0
+  }
+}

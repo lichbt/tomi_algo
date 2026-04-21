@@ -1,0 +1,77 @@
+{
+  "generated_at": "2026-04-17T17:07:42.301831+00:00",
+  "candidates": [
+    {
+      "idea_id": "2026-04-17-manual-donchian-volume-breakout",
+      "total_score": 10,
+      "family": "breakout",
+      "timeframe": [
+        "H4"
+      ],
+      "instrument_universe": [
+        "BTC_USD",
+        "XAU_USD"
+      ],
+      "why_selected": [
+        "score=10",
+        "family=breakout",
+        "passed minimum threshold"
+      ],
+      "status": "PENDING_MANUAL_APPROVAL"
+    },
+    {
+      "idea_id": "2026-04-17-manual-rsi-mean-reversion",
+      "total_score": 10,
+      "family": "mean_reversion",
+      "timeframe": [
+        "H4"
+      ],
+      "instrument_universe": [
+        "EUR_USD",
+        "BTC_USD"
+      ],
+      "why_selected": [
+        "score=10",
+        "family=mean_reversion",
+        "passed minimum threshold"
+      ],
+      "status": "PENDING_MANUAL_APPROVAL"
+    },
+    {
+      "idea_id": "2026-04-17-manual-bb-squeeze-volatility",
+      "total_score": 10,
+      "family": "volatility",
+      "timeframe": [
+        "H4"
+      ],
+      "instrument_universe": [
+        "XAU_USD",
+        "BTC_USD"
+      ],
+      "why_selected": [
+        "score=10",
+        "family=volatility",
+        "passed minimum threshold"
+      ],
+      "status": "PENDING_MANUAL_APPROVAL"
+    },
+    {
+      "idea_id": "2026-04-17-search-result:-site:",
+      "total_score": 7,
+      "family": null,
+      "timeframe": [
+        "H4"
+      ],
+      "instrument_universe": [
+        "BTC_USD",
+        "XAU_USD"
+      ],
+      "why_selected": [
+        "score=7",
+        "family=unknown",
+        "passed minimum threshold"
+      ],
+      "status": "PENDING_MANUAL_APPROVAL"
+    }
+  ]
+}

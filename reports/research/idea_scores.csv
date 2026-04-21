@@ -1,0 +1,14 @@
+idea_id,discovered_at,family,timeframe,novelty_score,simplicity_score,testability_score,deployability_score,edge_clarity_score,total_score,status
+2026-04-17-search-result:-site:,2026-04-17T16:45:26.760995+00:00,,H4,3,2,0,2,0,7,SCORED
+2026-04-17-search-result:-best-,2026-04-17T16:45:26.760995+00:00,,H4,0,2,0,2,0,4,SCORED
+2026-04-17-search-result:-quant,2026-04-17T16:45:26.760995+00:00,,H4,0,2,0,2,0,4,SCORED
+2026-04-17-search-result:-rsi-m,2026-04-17T16:45:26.760995+00:00,,H4,0,2,0,2,0,4,SCORED
+2026-04-17-search-result:-macd-,2026-04-17T16:45:26.760995+00:00,,H4,0,2,0,2,0,4,SCORED
+2026-04-17-manual-donchian-volume-breakout,2026-04-17T16:55:00+07:00,breakout,H4,3,2,2,2,1,10,SCORED
+2026-04-17-manual-rsi-mean-reversion,2026-04-17T16:55:00+07:00,mean_reversion,H4,3,2,2,2,1,10,SCORED
+2026-04-17-manual-bb-squeeze-volatility,2026-04-17T16:55:00+07:00,volatility,H4,3,2,2,2,1,10,SCORED
+2026-04-18-search-result:-site:,2026-04-18T00:03:36.631436+00:00,,H4,3,2,0,2,0,7,SCORED
+2026-04-18-search-result:-best-,2026-04-18T00:03:36.631436+00:00,,H4,0,2,0,2,0,4,SCORED
+2026-04-18-search-result:-quant,2026-04-18T00:03:36.631436+00:00,,H4,0,2,0,2,0,4,SCORED
+2026-04-18-search-result:-rsi-m,2026-04-18T00:03:36.631436+00:00,,H4,0,2,0,2,0,4,SCORED
+2026-04-18-search-result:-macd-,2026-04-18T00:03:36.631436+00:00,,H4,0,2,0,2,0,4,SCORED

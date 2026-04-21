@@ -1,0 +1,42 @@
+# Scoring rules for idea screening
+
+scoring:
+  novelty:
+    enabled: true
+    weight: 3
+    same_family_days: 30
+  simplicity:
+    enabled: true
+    max_indicators: 3
+    max_entry_clauses: 2
+  testability:
+    enabled: true
+    allowed_timeframes:
+      - "H4"
+      - "D"
+    required_entry: true
+    required_exit: true
+  deployability:
+    enabled: true
+    check_liquidity: true
+    allowed_books:
+      - "OANDA"
+    min_spread_pct: 0.05
+  edge_clarity:
+    enabled: true
+    min_rationale_words: 10
+
+thresholds:
+  approve_min: 7.0
+  hold_min: 5.5
+  reject_max: 5.5
+
+family_map:
+  default: "breakout"
+  mappings:
+    moving_average_crossover: "trend"
+    rsi_mean_reversion: "mean_reversion"
+    bollinger_squeeze: "volatility"
+    donchian_breakout: "breakout"
+    volume_profile: "structure"
+    regime_switch: "regime"

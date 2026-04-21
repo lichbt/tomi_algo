@@ -1,0 +1,32 @@
+{
+  "deploy_legs": [
+    {
+      "strategy": "donchian_breakout_13",
+      "weight": 0.25,
+      "risk_pct": 0.01,
+      "kelly_fraction": 0.008261,
+      "status": "active"
+    },
+    {
+      "strategy": "volatility_expansion_20",
+      "weight": 0.25,
+      "risk_pct": 0.01,
+      "kelly_fraction": 0.004612,
+      "status": "active"
+    },
+    {
+      "strategy": "macd_momentum_17",
+      "weight": 0.25,
+      "risk_pct": 0.01,
+      "kelly_fraction": 0.004608,
+      "status": "active"
+    },
+    {
+      "strategy": "rsi_mean_reversion_10",
+      "weight": 0.25,
+      "risk_pct": 0.01,
+      "kelly_fraction": 0.001805,
+      "status": "active"
+    }
+  ]
+}

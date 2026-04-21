@@ -1,0 +1,16 @@
+{
+  "14": {
+    "instrument": "AUD_USD",
+    "direction": "buy",
+    "entry_price": 0.71755,
+    "highest_close": 0.71755,
+    "lowest_close": 0.71755
+  },
+  "7": {
+    "instrument": "USD_TRY",
+    "direction": "buy",
+    "entry_price": 44.88519,
+    "highest_close": 44.88519,
+    "lowest_close": 44.88519
+  }
+}

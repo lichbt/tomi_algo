@@ -1,0 +1,762 @@
+[
+  {
+    "name": "donchian_breakout_1",
+    "instrument": "aud_usd",
+    "tf": "h4",
+    "adaptive_config": {
+      "enabled": true,
+      "light_grid_max": 30,
+      "full_grid_max": 200,
+      "gate": {
+        "min_sharpe": 0.2,
+        "min_trades": 30,
+        "min_oos_is_ratio": 0.2
+      },
+      "risk": {
+        "model": "half_kelly",
+        "cap_pct": 0.01
+      }
+    }
+  },
+  {
+    "name": "donchian_breakout_2",
+    "instrument": "aud_usd",
+    "tf": "h4",
+    "adaptive_config": {
+      "enabled": true,
+      "light_grid_max": 30,
+      "full_grid_max": 200,
+      "gate": {
+        "min_sharpe": 0.2,
+        "min_trades": 30,
+        "min_oos_is_ratio": 0.2
+      },
+      "risk": {
+        "model": "half_kelly",
+        "cap_pct": 0.01
+      }
+    }
+  },
+  {
+    "name": "donchian_breakout_3",
+    "instrument": "aud_usd",
+    "tf": "h4",
+    "adaptive_config": {
+      "enabled": true,
+      "light_grid_max": 30,
+      "full_grid_max": 200,
+      "gate": {
+        "min_sharpe": 0.2,
+        "min_trades": 30,
+        "min_oos_is_ratio": 0.2
+      },
+      "risk": {
+        "model": "half_kelly",
+        "cap_pct": 0.01
+      }
+    }
+  },
+  {
+    "name": "macd_momentum_4",
+    "instrument": "aud_usd",
+    "tf": "h4",
+    "adaptive_config": {
+      "enabled": true,
+      "light_grid_max": 30,
+      "full_grid_max": 200,
+      "gate": {
+        "min_sharpe": 0.2,
+        "min_trades": 30,
+        "min_oos_is_ratio": 0.2
+      },
+      "risk": {
+        "model": "half_kelly",
+        "cap_pct": 0.01
+      }
+    }
+  },
+  {
+    "name": "macd_momentum_5",
+    "instrument": "aud_usd",
+    "tf": "h4",
+    "adaptive_config": {
+      "enabled": true,
+      "light_grid_max": 30,
+      "full_grid_max": 200,
+      "gate": {
+        "min_sharpe": 0.2,
+        "min_trades": 30,
+        "min_oos_is_ratio": 0.2
+      },
+      "risk": {
+        "model": "half_kelly",
+        "cap_pct": 0.01
+      }
+    }
+  },
+  {
+    "name": "macd_momentum_6",
+    "instrument": "aud_usd",
+    "tf": "h4",
+    "adaptive_config": {
+      "enabled": true,
+      "light_grid_max": 30,
+      "full_grid_max": 200,
+      "gate": {
+        "min_sharpe": 0.2,
+        "min_trades": 30,
+        "min_oos_is_ratio": 0.2
+      },
+      "risk": {
+        "model": "half_kelly",
+        "cap_pct": 0.01
+      }
+    }
+  },
+  {
+    "name": "volatility_expansion_7",
+    "instrument": "aud_usd",
+    "tf": "h4",
+    "adaptive_config": {
+      "enabled": true,
+      "light_grid_max": 30,
+      "full_grid_max": 200,
+      "gate": {
+        "min_sharpe": 0.2,
+        "min_trades": 30,
+        "min_oos_is_ratio": 0.2
+      },
+      "risk": {
+        "model": "half_kelly",
+        "cap_pct": 0.01
+      }
+    }
+  },
+  {
+    "name": "volatility_expansion_8",
+    "instrument": "aud_usd",
+    "tf": "h4",
+    "adaptive_config": {
+      "enabled": true,
+      "light_grid_max": 30,
+      "full_grid_max": 200,
+      "gate": {
+        "min_sharpe": 0.2,
+        "min_trades": 30,
+        "min_oos_is_ratio": 0.2
+      },
+      "risk": {
+        "model": "half_kelly",
+        "cap_pct": 0.01
+      }
+    }
+  },
+  {
+    "name": "volatility_expansion_9",
+    "instrument": "aud_usd",
+    "tf": "h4",
+    "adaptive_config": {
+      "enabled": true,
+      "light_grid_max": 30,
+      "full_grid_max": 200,
+      "gate": {
+        "min_sharpe": 0.2,
+        "min_trades": 30,
+        "min_oos_is_ratio": 0.2
+      },
+      "risk": {
+        "model": "half_kelly",
+        "cap_pct": 0.01
+      }
+    }
+  },
+  {
+    "name": "rsi_mean_reversion_10",
+    "instrument": "aud_usd",
+    "tf": "h4",
+    "adaptive_config": {
+      "enabled": true,
+      "light_grid_max": 30,
+      "full_grid_max": 200,
+      "gate": {
+        "min_sharpe": 0.2,
+        "min_trades": 30,
+        "min_oos_is_ratio": 0.2
+      },
+      "risk": {
+        "model": "half_kelly",
+        "cap_pct": 0.01
+      }
+    }
+  },
+  {
+    "name": "rsi_mean_reversion_11",
+    "instrument": "aud_usd",
+    "tf": "h4",
+    "adaptive_config": {
+      "enabled": true,
+      "light_grid_max": 30,
+      "full_grid_max": 200,
+      "gate": {
+        "min_sharpe": 0.2,
+        "min_trades": 30,
+        "min_oos_is_ratio": 0.2
+      },
+      "risk": {
+        "model": "half_kelly",
+        "cap_pct": 0.01
+      }
+    }
+  },
+  {
+    "name": "rsi_mean_reversion_12",
+    "instrument": "aud_usd",
+    "tf": "h4",
+    "adaptive_config": {
+      "enabled": true,
+      "light_grid_max": 30,
+      "full_grid_max": 200,
+      "gate": {
+        "min_sharpe": 0.2,
+        "min_trades": 30,
+        "min_oos_is_ratio": 0.2
+      },
+      "risk": {
+        "model": "half_kelly",
+        "cap_pct": 0.01
+      }
+    }
+  },
+  {
+    "name": "donchian_breakout_13",
+    "instrument": "btc_usd",
+    "tf": "h4",
+    "adaptive_config": {
+      "enabled": true,
+      "light_grid_max": 30,
+      "full_grid_max": 200,
+      "gate": {
+        "min_sharpe": 0.2,
+        "min_trades": 30,
+        "min_oos_is_ratio": 0.2
+      },
+      "risk": {
+        "model": "half_kelly",
+        "cap_pct": 0.01
+      }
+    }
+  },
+  {
+    "name": "donchian_breakout_14",
+    "instrument": "btc_usd",
+    "tf": "h4",
+    "adaptive_config": {
+      "enabled": true,
+      "light_grid_max": 30,
+      "full_grid_max": 200,
+      "gate": {
+        "min_sharpe": 0.2,
+        "min_trades": 30,
+        "min_oos_is_ratio": 0.2
+      },
+      "risk": {
+        "model": "half_kelly",
+        "cap_pct": 0.01
+      }
+    }
+  },
+  {
+    "name": "donchian_breakout_15",
+    "instrument": "btc_usd",
+    "tf": "h4",
+    "adaptive_config": {
+      "enabled": true,
+      "light_grid_max": 30,
+      "full_grid_max": 200,
+      "gate": {
+        "min_sharpe": 0.2,
+        "min_trades": 30,
+        "min_oos_is_ratio": 0.2
+      },
+      "risk": {
+        "model": "half_kelly",
+        "cap_pct": 0.01
+      }
+    }
+  },
+  {
+    "name": "macd_momentum_16",
+    "instrument": "btc_usd",
+    "tf": "h4",
+    "adaptive_config": {
+      "enabled": true,
+      "light_grid_max": 30,
+      "full_grid_max": 200,
+      "gate": {
+        "min_sharpe": 0.2,
+        "min_trades": 30,
+        "min_oos_is_ratio": 0.2
+      },
+      "risk": {
+        "model": "half_kelly",
+        "cap_pct": 0.01
+      }
+    }
+  },
+  {
+    "name": "macd_momentum_17",
+    "instrument": "btc_usd",
+    "tf": "h4",
+    "adaptive_config": {
+      "enabled": true,
+      "light_grid_max": 30,
+      "full_grid_max": 200,
+      "gate": {
+        "min_sharpe": 0.2,
+        "min_trades": 30,
+        "min_oos_is_ratio": 0.2
+      },
+      "risk": {
+        "model": "half_kelly",
+        "cap_pct": 0.01
+      }
+    }
+  },
+  {
+    "name": "macd_momentum_18",
+    "instrument": "btc_usd",
+    "tf": "h4",
+    "adaptive_config": {
+      "enabled": true,
+      "light_grid_max": 30,
+      "full_grid_max": 200,
+      "gate": {
+        "min_sharpe": 0.2,
+        "min_trades": 30,
+        "min_oos_is_ratio": 0.2
+      },
+      "risk": {
+        "model": "half_kelly",
+        "cap_pct": 0.01
+      }
+    }
+  },
+  {
+    "name": "volatility_expansion_19",
+    "instrument": "btc_usd",
+    "tf": "h4",
+    "adaptive_config": {
+      "enabled": true,
+      "light_grid_max": 30,
+      "full_grid_max": 200,
+      "gate": {
+        "min_sharpe": 0.2,
+        "min_trades": 30,
+        "min_oos_is_ratio": 0.2
+      },
+      "risk": {
+        "model": "half_kelly",
+        "cap_pct": 0.01
+      }
+    }
+  },
+  {
+    "name": "volatility_expansion_20",
+    "instrument": "btc_usd",
+    "tf": "h4",
+    "adaptive_config": {
+      "enabled": true,
+      "light_grid_max": 30,
+      "full_grid_max": 200,
+      "gate": {
+        "min_sharpe": 0.2,
+        "min_trades": 30,
+        "min_oos_is_ratio": 0.2
+      },
+      "risk": {
+        "model": "half_kelly",
+        "cap_pct": 0.01
+      }
+    }
+  },
+  {
+    "name": "volatility_expansion_21",
+    "instrument": "btc_usd",
+    "tf": "h4",
+    "adaptive_config": {
+      "enabled": true,
+      "light_grid_max": 30,
+      "full_grid_max": 200,
+      "gate": {
+        "min_sharpe": 0.2,
+        "min_trades": 30,
+        "min_oos_is_ratio": 0.2
+      },
+      "risk": {
+        "model": "half_kelly",
+        "cap_pct": 0.01
+      }
+    }
+  },
+  {
+    "name": "rsi_mean_reversion_22",
+    "instrument": "btc_usd",
+    "tf": "h4",
+    "adaptive_config": {
+      "enabled": true,
+      "light_grid_max": 30,
+      "full_grid_max": 200,
+      "gate": {
+        "min_sharpe": 0.2,
+        "min_trades": 30,
+        "min_oos_is_ratio": 0.2
+      },
+      "risk": {
+        "model": "half_kelly",
+        "cap_pct": 0.01
+      }
+    }
+  },
+  {
+    "name": "rsi_mean_reversion_23",
+    "instrument": "btc_usd",
+    "tf": "h4",
+    "adaptive_config": {
+      "enabled": true,
+      "light_grid_max": 30,
+      "full_grid_max": 200,
+      "gate": {
+        "min_sharpe": 0.2,
+        "min_trades": 30,
+        "min_oos_is_ratio": 0.2
+      },
+      "risk": {
+        "model": "half_kelly",
+        "cap_pct": 0.01
+      }
+    }
+  },
+  {
+    "name": "rsi_mean_reversion_24",
+    "instrument": "btc_usd",
+    "tf": "h4",
+    "adaptive_config": {
+      "enabled": true,
+      "light_grid_max": 30,
+      "full_grid_max": 200,
+      "gate": {
+        "min_sharpe": 0.2,
+        "min_trades": 30,
+        "min_oos_is_ratio": 0.2
+      },
+      "risk": {
+        "model": "half_kelly",
+        "cap_pct": 0.01
+      }
+    }
+  },
+  {
+    "name": "donchian_breakout_25",
+    "instrument": "eth_usd",
+    "tf": "h4",
+    "adaptive_config": {
+      "enabled": true,
+      "light_grid_max": 30,
+      "full_grid_max": 200,
+      "gate": {
+        "min_sharpe": 0.2,
+        "min_trades": 30,
+        "min_oos_is_ratio": 0.2
+      },
+      "risk": {
+        "model": "half_kelly",
+        "cap_pct": 0.01
+      }
+    }
+  },
+  {
+    "name": "donchian_breakout_26",
+    "instrument": "eth_usd",
+    "tf": "h4",
+    "adaptive_config": {
+      "enabled": true,
+      "light_grid_max": 30,
+      "full_grid_max": 200,
+      "gate": {
+        "min_sharpe": 0.2,
+        "min_trades": 30,
+        "min_oos_is_ratio": 0.2
+      },
+      "risk": {
+        "model": "half_kelly",
+        "cap_pct": 0.01
+      }
+    }
+  },
+  {
+    "name": "donchian_breakout_27",
+    "instrument": "eth_usd",
+    "tf": "h4",
+    "adaptive_config": {
+      "enabled": true,
+      "light_grid_max": 30,
+      "full_grid_max": 200,
+      "gate": {
+        "min_sharpe": 0.2,
+        "min_trades": 30,
+        "min_oos_is_ratio": 0.2
+      },
+      "risk": {
+        "model": "half_kelly",
+        "cap_pct": 0.01
+      }
+    }
+  },
+  {
+    "name": "macd_momentum_28",
+    "instrument": "eth_usd",
+    "tf": "h4",
+    "adaptive_config": {
+      "enabled": true,
+      "light_grid_max": 30,
+      "full_grid_max": 200,
+      "gate": {
+        "min_sharpe": 0.2,
+        "min_trades": 30,
+        "min_oos_is_ratio": 0.2
+      },
+      "risk": {
+        "model": "half_kelly",
+        "cap_pct": 0.01
+      }
+    }
+  },
+  {
+    "name": "macd_momentum_29",
+    "instrument": "eth_usd",
+    "tf": "h4",
+    "adaptive_config": {
+      "enabled": true,
+      "light_grid_max": 30,
+      "full_grid_max": 200,
+      "gate": {
+        "min_sharpe": 0.2,
+        "min_trades": 30,
+        "min_oos_is_ratio": 0.2
+      },
+      "risk": {
+        "model": "half_kelly",
+        "cap_pct": 0.01
+      }
+    }
+  },
+  {
+    "name": "macd_momentum_30",
+    "instrument": "eth_usd",
+    "tf": "h4",
+    "adaptive_config": {
+      "enabled": true,
+      "light_grid_max": 30,
+      "full_grid_max": 200,
+      "gate": {
+        "min_sharpe": 0.2,
+        "min_trades": 30,
+        "min_oos_is_ratio": 0.2
+      },
+      "risk": {
+        "model": "half_kelly",
+        "cap_pct": 0.01
+      }
+    }
+  },
+  {
+    "name": "volatility_expansion_31",
+    "instrument": "eth_usd",
+    "tf": "h4",
+    "adaptive_config": {
+      "enabled": true,
+      "light_grid_max": 30,
+      "full_grid_max": 200,
+      "gate": {
+        "min_sharpe": 0.2,
+        "min_trades": 30,
+        "min_oos_is_ratio": 0.2
+      },
+      "risk": {
+        "model": "half_kelly",
+        "cap_pct": 0.01
+      }
+    }
+  },
+  {
+    "name": "volatility_expansion_32",
+    "instrument": "eth_usd",
+    "tf": "h4",
+    "adaptive_config": {
+      "enabled": true,
+      "light_grid_max": 30,
+      "full_grid_max": 200,
+      "gate": {
+        "min_sharpe": 0.2,
+        "min_trades": 30,
+        "min_oos_is_ratio": 0.2
+      },
+      "risk": {
+        "model": "half_kelly",
+        "cap_pct": 0.01
+      }
+    }
+  },
+  {
+    "name": "volatility_expansion_33",
+    "instrument": "eth_usd",
+    "tf": "h4",
+    "adaptive_config": {
+      "enabled": true,
+      "light_grid_max": 30,
+      "full_grid_max": 200,
+      "gate": {
+        "min_sharpe": 0.2,
+        "min_trades": 30,
+        "min_oos_is_ratio": 0.2
+      },
+      "risk": {
+        "model": "half_kelly",
+        "cap_pct": 0.01
+      }
+    }
+  },
+  {
+    "name": "rsi_mean_reversion_34",
+    "instrument": "eth_usd",
+    "tf": "h4",
+    "adaptive_config": {
+      "enabled": true,
+      "light_grid_max": 30,
+      "full_grid_max": 200,
+      "gate": {
+        "min_sharpe": 0.2,
+        "min_trades": 30,
+        "min_oos_is_ratio": 0.2
+      },
+      "risk": {
+        "model": "half_kelly",
+        "cap_pct": 0.01
+      }
+    }
+  },
+  {
+    "name": "rsi_mean_reversion_35",
+    "instrument": "eth_usd",
+    "tf": "h4",
+    "adaptive_config": {
+      "enabled": true,
+      "light_grid_max": 30,
+      "full_grid_max": 200,
+      "gate": {
+        "min_sharpe": 0.2,
+        "min_trades": 30,
+        "min_oos_is_ratio": 0.2
+      },
+      "risk": {
+        "model": "half_kelly",
+        "cap_pct": 0.01
+      }
+    }
+  },
+  {
+    "name": "rsi_mean_reversion_36",
+    "instrument": "eth_usd",
+    "tf": "h4",
+    "adaptive_config": {
+      "enabled": true,
+      "light_grid_max": 30,
+      "full_grid_max": 200,
+      "gate": {
+        "min_sharpe": 0.2,
+        "min_trades": 30,
+        "min_oos_is_ratio": 0.2
+      },
+      "risk": {
+        "model": "half_kelly",
+        "cap_pct": 0.01
+      }
+    }
+  },
+  {
+    "name": "donchian_breakout_37",
+    "instrument": "eur_usd",
+    "tf": "h4",
+    "adaptive_config": {
+      "enabled": true,
+      "light_grid_max": 30,
+      "full_grid_max": 200,
+      "gate": {
+        "min_sharpe": 0.2,
+        "min_trades": 30,
+        "min_oos_is_ratio": 0.2
+      },
+      "risk": {
+        "model": "half_kelly",
+        "cap_pct": 0.01
+      }
+    }
+  },
+  {
+    "name": "donchian_breakout_38",
+    "instrument": "eur_usd",
+    "tf": "h4",
+    "adaptive_config": {
+      "enabled": true,
+      "light_grid_max": 30,
+      "full_grid_max": 200,
+      "gate": {
+        "min_sharpe": 0.2,
+        "min_trades": 30,
+        "min_oos_is_ratio": 0.2
+      },
+      "risk": {
+        "model": "half_kelly",
+        "cap_pct": 0.01
+      }
+    }
+  },
+  {
+    "name": "donchian_breakout_39",
+    "instrument": "eur_usd",
+    "tf": "h4",
+    "adaptive_config": {
+      "enabled": true,
+      "light_grid_max": 30,
+      "full_grid_max": 200,
+      "gate": {
+        "min_sharpe": 0.2,
+        "min_trades": 30,
+        "min_oos_is_ratio": 0.2
+      },
+      "risk": {
+        "model": "half_kelly",
+        "cap_pct": 0.01
+      }
+    }
+  },
+  {
+    "name": "macd_momentum_40",
+    "instrument": "eur_usd",
+    "tf": "h4",
+    "adaptive_config": {
+      "enabled": true,
+      "light_grid_max": 30,
+      "full_grid_max": 200,
+      "gate": {
+        "min_sharpe": 0.2,
+        "min_trades": 30,
+        "min_oos_is_ratio": 0.2
+      },
+      "risk": {
+        "model": "half_kelly",
+        "cap_pct": 0.01
+      }
+    }
+  }
+]

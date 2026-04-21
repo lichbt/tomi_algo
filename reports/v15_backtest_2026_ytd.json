@@ -1,0 +1,99 @@
+{
+  "period": {
+    "from": "2026-01-01",
+    "to": "2026-04-16"
+  },
+  "legs_used": 12,
+  "start_nav": 100000.0,
+  "end_nav": 100017.49574595387,
+  "total_return_pct": 0.01749574595386605,
+  "pnl": 17.495745953870937,
+  "sharpe": 0.028552251393072176,
+  "max_drawdown_pct": -2.4741433137281943,
+  "per_leg": [
+    {
+      "key": "macd_momentum_XAG_USD_H4",
+      "bars": 441,
+      "weight": 0.08333333333333334,
+      "return_pct": 0.7682638423660793,
+      "trades_proxy": 18
+    },
+    {
+      "key": "volatility_expansion_XAG_USD_H4",
+      "bars": 441,
+      "weight": 0.08333333333333334,
+      "return_pct": 0.37409129926939677,
+      "trades_proxy": 8
+    },
+    {
+      "key": "volatility_expansion_NAS100_USD_H4",
+      "bars": 444,
+      "weight": 0.08333333333333334,
+      "return_pct": 0.2763113811867557,
+      "trades_proxy": 9
+    },
+    {
+      "key": "volatility_expansion_USD_TRY_D",
+      "bars": 75,
+      "weight": 0.08333333333333334,
+      "return_pct": 0.0,
+      "trades_proxy": 0
+    },
+    {
+      "key": "volatility_expansion_XAU_USD_D",
+      "bars": 73,
+      "weight": 0.08333333333333334,
+      "return_pct": 0.0,
+      "trades_proxy": 0
+    },
+    {
+      "key": "macd_momentum_XAU_USD_D",
+      "bars": 73,
+      "weight": 0.08333333333333334,
+      "return_pct": 0.0,
+      "trades_proxy": 0
+    },
+    {
+      "key": "volatility_expansion_BCO_USD_D",
+      "bars": 73,
+      "weight": 0.08333333333333334,
+      "return_pct": 0.0,
+      "trades_proxy": 0
+    },
+    {
+      "key": "macd_momentum_USD_TRY_D",
+      "bars": 75,
+      "weight": 0.08333333333333334,
+      "return_pct": -0.009966615137824153,
+      "trades_proxy": 3
+    },
+    {
+      "key": "volatility_volume_CORN_USD_H4",
+      "bars": 425,
+      "weight": 0.08333333333333334,
+      "return_pct": -0.08187561167599666,
+      "trades_proxy": 4
+    },
+    {
+      "key": "macd_momentum_NAS100_USD_H4",
+      "bars": 444,
+      "weight": 0.08333333333333334,
+      "return_pct": -0.1602481141961043,
+      "trades_proxy": 15
+    },
+    {
+      "key": "volatility_expansion_BTC_USD_H4",
+      "bars": 447,
+      "weight": 0.08333333333333334,
+      "return_pct": -0.2826440212698955,
+      "trades_proxy": 10
+    },
+    {
+      "key": "macd_momentum_BTC_USD_H4",
+      "bars": 447,
+      "weight": 0.08333333333333334,
+      "return_pct": -0.8517394382982602,
+      "trades_proxy": 25
+    }
+  ]
+}

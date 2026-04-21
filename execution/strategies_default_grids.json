@@ -1,0 +1,12 @@
+{
+  "donchian_breakout_BTC_USD_H4": 0.0201,
+  "macd_momentum_XAG_USD_H4": 0.0142,
+  "volatility_expansion_BTC_USD_H4": 0.0184,
+  "volatility_expansion_XAU_USD_H4": 0.0236,
+  "volatility_expansion_EUR_USD_H4": 0.0236,
+  "donchian_breakout_GBP_USD_H4": 0.0201,
+  "donchian_breakout_AUD_USD_H4": 0.0201,
+  "macd_momentum_JPY_USD_H4": 0.0142,
+  "donchian_breakout_USD_CAD_H4": 0.0201,
+  "donchian_breakout_NZD_USD_H4": 0.0201
+}

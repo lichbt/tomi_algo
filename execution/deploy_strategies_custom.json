@@ -1,0 +1,29 @@
+[
+  {
+    "strategy": "donchian_breakout",
+    "instrument": "BTC_USD",
+    "tf": "H4",
+    "params": {
+      "lookback": 20,
+      "breakout_bars": 2,
+      "stop_atr_mult": 3.0,
+      "atr_period": 30,
+      "volume_filter_mult": 1.5,
+      "min_bars": 5
+    },
+    "kelly_pct": 0.00292
+  },
+  {
+    "strategy": "rsi_mean_reversion",
+    "instrument": "AUD_USD",
+    "tf": "H4",
+    "params": {
+      "rsi_period": 14,
+      "oversold": 30,
+      "overbought": 70,
+      "atr_period": 14,
+      "risk_reward_ratio": 2.0
+    },
+    "kelly_pct": 0.00708
+  }
+]
